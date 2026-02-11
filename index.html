@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Image Downloader</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "jszip": "https://esm.sh/jszip@3.10.1"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <div class="input-panel">
+      <div class="header-row">
+        <span>SKU</span>
+        <span>URL</span>
+      </div>
+      <textarea
+        id="pasteArea"
+        spellcheck="false"
+        placeholder="Paste from Excel: SKU (left) and URL (right), one row per image&#10;Example:&#10;ABC123[TAB]https://example.com/image1.jpg&#10;DEF456[TAB]https://example.com/image2.png"
+      ></textarea>
+      <div class="info-row">
+        <span id="rowCount">0 / 100 rows</span>
+        <span id="status"></span>
+      </div>
+      <button id="downloadBtn">Download ZIP</button>
+    </div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
